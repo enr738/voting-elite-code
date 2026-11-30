@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-dark-bg text-zinc-100 antialiased;
+  background-image: radial-gradient(circle at 50% 0%, rgba(106, 1, 252, 0.25) 0%, transparent 60%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+.glass {
+  @apply bg-dark-card/70 border border-dark-border backdrop-blur-xl rounded-2xl;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-brand-600 px-5 py-3 font-bold text-white shadow-glow transition hover:bg-brand-700 disabled:opacity-50 disabled:cursor-not-allowed;
+}
